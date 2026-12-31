@@ -1,0 +1,1 @@
+import{invoke as a}from"./core-Zw7bkFZA.js";async function t(){return await a("plugin:autostart|is_enabled")}async function n(){await a("plugin:autostart|enable")}async function i(){await a("plugin:autostart|disable")}export{i as disable,n as enable,t as isEnabled};

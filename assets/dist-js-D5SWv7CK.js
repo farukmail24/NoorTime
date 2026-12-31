@@ -1,0 +1,1 @@
+import{invoke as o}from"./core-Zw7bkFZA.js";async function e(e={}){return"object"==typeof e&&Object.freeze(e),await o("plugin:dialog|open",{options:e})}export{e as open};
